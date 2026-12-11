@@ -1,0 +1,16 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+  - ../mlflow
+images:
+  - name: ghcr.io/mlflow/mlflow
+    newName: inference-api
+    newTag: v4.0
+patches:
+  - target:
+      kind: Deployment
+      name: mlflow
+    patch: |-
+      - op: add
+        path: /spec/template/spec/containers/0/imagePullPolicy
+        value: Never

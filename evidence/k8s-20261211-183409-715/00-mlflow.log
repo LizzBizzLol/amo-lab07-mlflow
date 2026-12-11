@@ -1,0 +1,8 @@
+NAME                          READY   STATUS    RESTARTS   AGE
+pod/mlflow-6b9485bb7c-zzfgm   1/1     Running   0          43s
+
+NAME             TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)    AGE
+service/mlflow   ClusterIP   10.101.205.26   <none>        5000/TCP   46s
+
+NAME                                STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS   VOLUMEATTRIBUTESCLASS   AGE
+persistentvolumeclaim/mlflow-data   Bound    pvc-cdf6d027-cd42-4a4c-a158-3e165bb32d5c   1Gi        RWO            standard       <unset>                 44s

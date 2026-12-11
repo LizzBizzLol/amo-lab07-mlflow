@@ -1,0 +1,50 @@
+{
+  "tracking_uri": "http://127.0.0.1:58179",
+  "runtime": "D:\\AMO-Lab07-runtime\\local\\registry-efqoj9dw",
+  "runs": [
+    {
+      "algorithm": "LinearRegression",
+      "run_id": "d4ce0206094b40f59185d097c412b9be",
+      "registry_version": 1,
+      "model_uri": "models:/m-2de73acd5def48d28e7f5b12e577fcf8",
+      "mae": 19.675356018353355,
+      "rmse": 30.588634531107747,
+      "r2": 0.39534273434575695
+    },
+    {
+      "algorithm": "Ridge",
+      "run_id": "48b841af0277477fb979f7c46827f1e5",
+      "registry_version": 2,
+      "model_uri": "models:/m-7b843214ea394826b1356824925eb9d9",
+      "mae": 19.182976097852574,
+      "rmse": 30.368124926108365,
+      "r2": 0.40402910740025066
+    }
+  ],
+  "responses": [
+    {
+      "stage": 1,
+      "model_version": "v4.0",
+      "variant": "titanic-fare",
+      "fare_estimate": 11.25,
+      "registry_version": 1,
+      "model_alias": "champion"
+    },
+    {
+      "stage": 2,
+      "model_version": "v4.0",
+      "variant": "titanic-fare",
+      "fare_estimate": 11.98,
+      "registry_version": 2,
+      "model_alias": "champion"
+    },
+    {
+      "stage": 3,
+      "model_version": "v4.0",
+      "variant": "titanic-fare",
+      "fare_estimate": 11.25,
+      "registry_version": 1,
+      "model_alias": "champion"
+    }
+  ]
+}

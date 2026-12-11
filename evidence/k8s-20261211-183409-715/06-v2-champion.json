@@ -1,0 +1,11 @@
+{
+  "response": {
+    "model_version": "v4.0",
+    "variant": "titanic-fare",
+    "fare_estimate": 11.98,
+    "registry_version": 2,
+    "model_alias": "champion"
+  },
+  "pod": "inference-api-54649b89cd-pjclg",
+  "image_id": "sha256:63b0c575a6ae769cd67d60c33ad80c8ecc2d7630482e08fc2a14dbf08e075c9e"
+}

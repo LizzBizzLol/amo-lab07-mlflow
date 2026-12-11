@@ -1,0 +1,20 @@
+[
+  {
+    "algorithm": "LinearRegression",
+    "train_rows": 712,
+    "test_rows": 179,
+    "fare_estimate": 11.25,
+    "mae": 19.675356018353355,
+    "rmse": 30.588634531107747,
+    "r2": 0.39534273434575695
+  },
+  {
+    "algorithm": "Ridge",
+    "train_rows": 712,
+    "test_rows": 179,
+    "fare_estimate": 11.98,
+    "mae": 19.182976097852574,
+    "rmse": 30.368124926108365,
+    "r2": 0.40402910740025066
+  }
+]

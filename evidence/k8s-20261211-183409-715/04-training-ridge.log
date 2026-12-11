@@ -1,0 +1,8 @@
+D:\AMO-Lab07-runtime\mlflow-venv\Lib\site-packages\mlflow\types\utils.py:440: UserWarning: Hint: Inferred schema contains integer column(s). Integer columns in Python cannot represent missing values. If your input data contains missing values at inference time, it will be encoded as floats and will cause a schema enforcement error. The best way to avoid this problem is to infer the model schema based on a realistic data sample (training dataset) that includes missing values. Alternatively, you can declare integer columns as doubles (float64) whenever these columns may have missing values. See `Handling Integers With Missing Values <https://www.mlflow.org/docs/latest/models.html#handling-integers-with-missing-values>`_ for more details.
+  warnings.warn(
+Registered model 'titanic-fare' already exists. Creating a new version of this model...
+2026/12/11 18:46:52 INFO mlflow.store.model_registry.abstract_store: Waiting up to 300 seconds for model version to finish creation. Model name: titanic-fare, version 2
+Created version '2' of model 'titanic-fare'.
+🏃 View run Ridge at: http://127.0.0.1:15008/#/experiments/1/runs/22c0b7ad52a948469c32e32fb5284f5b
+🧪 View experiment at: http://127.0.0.1:15008/#/experiments/1
+{"algorithm": "Ridge", "run_id": "22c0b7ad52a948469c32e32fb5284f5b", "registry_version": 2, "model_uri": "models:/m-d8b7bf42de6041c8b05cecb62e7c4a0c", "mae": 19.182976097852574, "rmse": 30.368124926108365, "r2": 0.40402910740025066}

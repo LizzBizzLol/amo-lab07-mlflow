@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+baseline/model.pkl
+mlflow.db
+mlruns/
+mlartifacts/
+evidence/*.tar
+/training/data/*.csv
