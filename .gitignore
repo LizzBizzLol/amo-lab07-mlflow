@@ -6,3 +6,4 @@ mlruns/
 mlartifacts/
 evidence/*.tar
 /training/data/*.csv
+!/training/data/titanic_train.csv

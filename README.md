@@ -4,7 +4,7 @@
 
 ## Локальная проверка
 
-Скачайте `train.csv` из [Titanic на Kaggle](https://www.kaggle.com/competitions/titanic/data) и сохраните как `training/data/titanic_train.csv` (создайте каталог `training/data/`). Исходный CSV не входит в репозиторий. Команды из каталога проекта в PowerShell:
+Датасет для обучения лежит в `training/data/titanic_train.csv`. Это та же версия Titanic, которая использована в сохранённых прогонах. Команды из каталога проекта в PowerShell:
 
 ```powershell
 python -m venv .venv
@@ -22,7 +22,7 @@ python -m venv .venv
 
 ```powershell
 kubectl --context minikube apply -f k8s/namespace.yaml
-kubectl --context minikube apply -f k8s/mlflow
+kubectl --context minikube apply -k k8s/mlflow
 kubectl --context minikube -n ml-registry-student01 rollout status deploy/mlflow
 kubectl --context minikube -n ml-registry-student01 port-forward --address 127.0.0.1 svc/mlflow 5000:5000
 ```
@@ -49,4 +49,4 @@ curl.exe --fail-with-body -H 'Content-Type: application/json' --data-binary '@sa
 
 MLflow UI доступен на http://127.0.0.1:5000. Список скриншотов для сдачи — в [отчёте](REPORT.md).
 
-Если официальный образ MLflow медленно скачивается, можно сначала собрать и загрузить `inference-api:v4.0` в Minikube, затем применить `kubectl --context minikube apply -k k8s/local-mlflow` вместо `apply -f k8s/mlflow`. Контейнер сервера использует тот же локальный образ с установленным MLflow 3.14.0, но запускает команду `mlflow server`. PVC, SQLite, сервис и доступ к UI остаются прежними.
+Если официальный образ MLflow медленно скачивается, можно сначала собрать и загрузить `inference-api:v4.0` в Minikube, затем применить `kubectl --context minikube apply -k k8s/local-mlflow` вместо `apply -k k8s/mlflow`. Контейнер сервера использует тот же локальный образ с установленным MLflow 3.14.0, но запускает команду `mlflow server`. PVC, SQLite, сервис и доступ к UI остаются прежними.
